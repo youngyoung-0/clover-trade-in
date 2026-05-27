@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <!-- ======================================================
+       Clover Trade — AI 기반 무역 컴플라이언스 인텔리전스 플랫폼
+       Premium Light Glassmorphism Landing Page
+       ====================================================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO 메타 태그 -->
+  <title>Clover Trade - AI 기반 무역 컴플라이언스 인텔리전스 플랫폼</title>
+  <meta name="description" content="Clover Trade는 중소 무역업체를 위한 AI 기반 무역 컴플라이언스 인텔리전스 플랫폼입니다. 실시간 규제 모니터링, 품목별 리스크 스코어 자동 산출, 필요 서류 체크리스트 자동 생성으로 통관 리스크를 사전에 차단합니다.">
+
+  <!-- Open Graph 메타 태그 — 소셜 미디어 공유 시 표시 -->
+  <meta property="og:title" content="Clover Trade - AI 기반 무역 컴플라이언스 인텔리전스 플랫폼">
+  <meta property="og:description" content="선적 전에 알아야 할 모든 것. 실시간 규제 모니터링, 품목별 리스크 스코어 자동 산출, 필요 서류 체크리스트 자동 생성.">
+  <meta property="og:type" content="website">
+
+  <!-- 파비콘 -->
+  <link rel="icon" type="image/png" href="assets/clover_brand1.png">
+
+  <!-- 히어로 이미지 프리로드 — LCP 최적화 -->
+  <link rel="preload" as="image" href="assets/clover_brand1.png">
+
+  <!-- Google Fonts: Outfit (영문) + Noto Sans KR (한글) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- 메인 스타일시트 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- ============================================================
+       내비게이션 바
+       - 로고, 섹션 앵커 링크, 모바일 햄버거 메뉴
+       ============================================================ -->
+  <nav class="navbar" id="navbar" aria-label="메인 내비게이션">
+    <div class="container navbar-inner" style="display: flex; align-items: center; justify-content: space-between; width: 100%;">
+      <a href="#hero" class="navbar__logo" aria-label="Clover 홈으로 이동">
+        <img src="assets/clover_brand1.png" alt="Clover 로고" class="navbar-logo" width="48" height="48">
+        <span class="navbar__logo-text">Clover Trade</span>
+      </a>
+
+      <!-- 데스크톱 내비게이션 링크 -->
+      <ul class="navbar__links" id="navbar-links" role="list">
+        <li><a href="#problem" class="navbar__link">서비스 소개</a></li>
+        <li><a href="#features" class="navbar__link">핵심 기능</a></li>
+        <li><a href="#data" class="navbar__link">데이터 인프라</a></li>
+        <li><a href="#cta" class="btn-nav-cta" style="margin-left: var(--space-4);">무료 시작하기</a></li>
+      </ul>
+
+      <!-- 모바일 햄버거 토글 버튼 -->
+      <button class="navbar__toggle" id="menu-toggle" aria-label="메뉴 열기/닫기" aria-expanded="false" aria-controls="navbar-links">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       메인 콘텐츠 영역
+       ============================================================ -->
+  <main>
+    <!-- ==========================================================
+         히어로 섹션
+         - 메인 헤드카피, 서브타이틀, CTA 버튼, 장식용 배경 오브, 대시보드 목업
+         ========================================================== -->
+    <section id="hero" class="hero">
+      <div class="container hero-container" style="display: flex; flex-direction: column; align-items: center;">
+        <div class="hero__content">
+          <!-- 프리미엄 배지 아이콘 -->
+          <div class="hero__eyebrow">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 6px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            AI-POWERED TRADE COMPLIANCE
+          </div>
+          
+          <h1 class="hero__title">선적 전에 알아야 할 모든 것</h1>
+          <p class="hero__subtitle">AI 기반 무역 컴플라이언스 인텔리전스 플랫폼</p>
+          <p class="hero__desc" style="font-size: var(--text-md); color: var(--text-secondary); max-width: 650px; margin: -20px auto var(--space-8); line-height: var(--leading-relaxed);">
+            한국어 기반 실시간 무역 규제 모니터링, 품목별 리스크 스코어 자동 산출, 맞춤형 필수 통관 서류 체크리스트 자동 생성
+          </p>
+          
+          <div class="hero__actions">
+            <a href="#cta" class="btn btn-primary" id="hero-cta-primary" style="padding: var(--space-4) var(--space-8); font-size: var(--text-md);">무료로 시작하기</a>
+            <a href="#features" class="btn btn-secondary" id="hero-cta-secondary" style="padding: var(--space-4) var(--space-8); font-size: var(--text-md);">체험하기</a>
+          </div>
+        </div>
+
+        <!-- ============================================================
+             프리미엄 제품 대시보드 시뮬레이터 목업 (Hero Mockup)
+             - 텍스트 위주의 밋밋한 화면에서 탈피한 시각적 감탄 유도 요소
+             ============================================================ -->
+        <div class="hero__mockup-wrapper animate-on-scroll" style="width: 100%; max-width: 900px; margin-top: var(--space-16); position: relative; z-index: var(--z-base);">
+          <div class="hero-mockup-window" style="background: var(--surface-glass); backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.8); border-radius: var(--radius-xl); box-shadow: var(--shadow-xl); overflow: hidden; padding-bottom: 20px;">
+            <!-- 브라우저 바 -->
+            <div class="mockup-header" style="height: 40px; background: rgba(226, 232, 240, 0.4); border-bottom: 1px solid var(--surface-glass-border); display: flex; align-items: center; padding: 0 var(--space-4); justify-content: space-between;">
+              <div class="mockup-dots" style="display: flex; gap: 6px;">
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+              </div>
+              <div class="mockup-url-bar" style="width: 50%; height: 24px; background: #FFFFFF; border-radius: var(--radius-full); font-size: 11px; display: flex; align-items: center; justify-content: center; color: var(--text-secondary); border: 1px solid var(--surface-glass-border);">
+                https://app.clovertrade.in/dashboard
+              </div>
+              <div style="width: 40px;"></div>
+            </div>
+            
+            <!-- 대시보드 내부 콘텐츠 -->
+            <div class="mockup-body" style="padding: var(--space-6); display: grid; grid-template-columns: 1fr 1.8fr 1.2fr; gap: var(--space-6); text-align: left;">
+              <!-- 1열: 히스토리 -->
+              <div style="border-right: 1px solid var(--surface-glass-border); padding-right: var(--space-4);">
+                <div style="font-family: var(--font-heading); font-size: 12px; font-weight: 700; color: var(--text-tertiary); text-transform: uppercase; margin-bottom: var(--space-4);">Recent Scans</div>
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                  <div style="background: rgba(255,255,255,0.9); padding: 10px; border-radius: var(--radius-md); border: 1px solid var(--surface-glass-border); font-size: 12px; font-weight: 500; display: flex; justify-content: space-between;">
+                    <span>🔋 리튬이온 배터리</span>
+                    <span style="color: var(--alert-red-text); font-weight: 700;">72/100 🔴</span>
+                  </div>
+                  <div style="background: rgba(255,255,255,0.9); padding: 10px; border-radius: var(--radius-md); border: 1px solid var(--surface-glass-border); font-size: 12px; font-weight: 500; display: flex; justify-content: space-between;">
+                    <span>🧥 아웃도어 재킷</span>
+                    <span style="color: var(--alert-green-text); font-weight: 700;">28/100 🟢</span>
+                  </div>
+                  <div style="background: rgba(255,255,255,0.9); padding: 10px; border-radius: var(--radius-md); border: 1px solid var(--surface-glass-border); font-size: 12px; font-weight: 500; display: flex; justify-content: space-between;">
+                    <span>💄 기능성 에센스</span>
+                    <span style="color: var(--alert-amber-text); font-weight: 700;">65/100 🟡</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2열: 스캐너 결과 미리보기 -->
+              <div>
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--space-4);">
+                  <div style="font-family: var(--font-heading); font-size: 12px; font-weight: 700; color: var(--text-tertiary); text-transform: uppercase;">SCAN ANALYSIS</div>
+                  <span style="font-size: 11px; background: var(--alert-red-bg); color: var(--alert-red-text); padding: 2px 8px; border-radius: var(--radius-full); font-weight: 600;">KR 🇰🇷 → US 🇺🇸</span>
+                </div>
+                <div style="background: rgba(255,255,255,0.9); padding: var(--space-4); border-radius: var(--radius-lg); border: 1px solid var(--surface-glass-border);">
+                  <div style="display: flex; align-items: center; gap: 15px; margin-bottom: var(--space-4);">
+                    <div style="width: 54px; height: 54px; border-radius: 50%; background: conic-gradient(var(--alert-red-text) 0deg, var(--alert-red-text) 259.2deg, #F1F5F9 259.2deg); display: flex; align-items: center; justify-content: center; font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: var(--alert-red-text);">72</div>
+                    <div>
+                      <h4 style="font-size: 14px; font-weight: 700; color: var(--text-primary);">수출 통관 리스크: 고위험 (🔴 Alert)</h4>
+                      <p style="font-size: 11px; color: var(--text-secondary); margin: 0;">리튬이온 배터리 (HS 8507.60)</p>
+                    </div>
+                  </div>
+                  <div style="display: flex; flex-direction: column; gap: 6px;">
+                    <div style="font-size: 11px; background: rgba(239, 68, 68, 0.05); border-left: 3px solid #EF4444; padding: 6px; border-radius: 0 4px 4px 0;">
+                      🚨 <strong>UN38.3 인증서 필수</strong> - 선적 불가 및 압수 리스크 높음.
+                    </div>
+                    <div style="font-size: 11px; background: rgba(245, 158, 11, 0.05); border-left: 3px solid #F59E0B; padding: 6px; border-radius: 0 4px 4px 0;">
+                      ⚠️ <strong>전략물자(이중용도)</strong> 해당 여부 정밀 검토 권고.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3열: 체크리스트 -->
+              <div>
+                <div style="font-family: var(--font-heading); font-size: 12px; font-weight: 700; color: var(--text-tertiary); text-transform: uppercase; margin-bottom: var(--space-4);">DOCS CHECKLIST</div>
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                  <label style="font-size: 11px; display: flex; align-items: center; gap: 6px; color: var(--text-primary); font-weight: 500;">
+                    <input type="checkbox" checked disabled style="accent-color: var(--clv-green);"> UN38.3 시험성적서
+                  </label>
+                  <label style="font-size: 11px; display: flex; align-items: center; gap: 6px; color: var(--text-primary); font-weight: 500;">
+                    <input type="checkbox" checked disabled style="accent-color: var(--clv-green);"> 안전데이터시트(MSDS)
+                  </label>
+                  <label style="font-size: 11px; display: flex; align-items: center; gap: 6px; color: var(--text-primary); font-weight: 500;">
+                    <input type="checkbox" disabled> 위험물 포장증명서
+                  </label>
+                  <label style="font-size: 11px; display: flex; align-items: center; gap: 6px; color: var(--text-primary); font-weight: 500;">
+                    <input type="checkbox" disabled> 전략물자 수출허가서
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D 뎁스 효과를 주는 사이드 데코레이션 블러 오브 -->
+        <div class="hero__orb hero__orb--green" aria-hidden="true" style="top: 35%;"></div>
+        <div class="hero__orb hero__orb--navy" aria-hidden="true" style="bottom: 10%;"></div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         문제 정의 섹션
+         - 중소 무역업체가 겪는 현실적인 시나리오와 통계
+         - 이모지를 세련된 인라인 SVG로 전부 전면 교체
+         ========================================================== -->
+    <section id="problem" class="problem">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">지금 중소 무역업체가 겪는 현실</h2>
+
+        <div class="problem__grid">
+          <!-- 좌측 컬럼: 가상 수출 시나리오 타임라인 (BEM 교체 완료) -->
+          <div class="problem__timeline animate-on-scroll">
+            <div class="timeline-card timeline-card--amber" id="timeline-step-1">
+              <span class="timeline-card__step">Step 1</span>
+              <h3 class="timeline-card__title">네이버/구글 검색 의존</h3>
+              <p class="timeline-card__desc">포탈에 "베트남 의류 수출 서류"를 무작정 검색하여 정보 수집 시도</p>
+            </div>
+            
+            <div class="timeline-card timeline-card--amber" id="timeline-step-2">
+              <span class="timeline-card__step">Step 2</span>
+              <h3 class="timeline-card__title">출처 불명확한 블로그 참고</h3>
+              <p class="timeline-card__desc">최신 업데이트 여부를 확인할 수 없는 수년 전 블로그 포스팅 참고</p>
+            </div>
+            
+            <div class="timeline-card timeline-card--amber" id="timeline-step-3">
+              <span class="timeline-card__step">Step 3</span>
+              <h3 class="timeline-card__title">관세사 유선 통화 대기</h3>
+              <p class="timeline-card__desc">직접 물어보기 위해 관세사에 전화를 거나 연락이 닿지 않고 대기</p>
+            </div>
+            
+            <div class="timeline-card timeline-card--amber" id="timeline-step-4">
+              <span class="timeline-card__step">Step 4</span>
+              <h3 class="timeline-card__title">무검증 임의 선적</h3>
+              <p class="timeline-card__desc">일정 압박에 밀려 필요한 컴플라이언스 체크 없이 일단 보딩</p>
+            </div>
+            
+            <div class="timeline-card timeline-card--red" id="timeline-step-5">
+              <span class="timeline-card__step">Step 5</span>
+              <h3 class="timeline-card__title">❌ 통관 거부 및 비용 폭탄</h3>
+              <p class="timeline-card__desc">현지 통관 규제 미충족으로 적재 거부 → 반송, 재선적, 막대한 보관료 손실</p>
+            </div>
+          </div>
+
+          <!-- 우측 컬럼: 핵심 통계 카드 (Feather SVG 도입 및 클래스 매핑) -->
+          <div class="problem__stats animate-on-scroll">
+            <!-- 카드 1: KOTRA -->
+            <div class="stat-card" id="stat-kotra">
+              <div class="stat-card__icon" style="color: var(--clv-green); margin-bottom: var(--space-4); display: flex; justify-content: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-package"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"></line><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+              </div>
+              <span class="stat-card__number stat-number" data-target="7722" data-suffix="건">0</span>
+              <p class="stat-card__label">KOTRA 관세 대응 119 상담 건수 (7개월 간)</p>
+            </div>
+            
+            <!-- 카드 2: 피해 비율 -->
+            <div class="stat-card" id="stat-damage">
+              <div class="stat-card__icon" style="color: var(--clv-green); margin-bottom: var(--space-4); display: flex; justify-content: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-clipboard"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect></svg>
+              </div>
+              <span class="stat-card__number stat-card__number--green stat-number" data-target="47" data-suffix="%">0</span>
+              <p class="stat-card__label">수출 중소기업 관세 및 통관 피해 무경험 비율 (단 53%만 무사고)</p>
+            </div>
+            
+            <!-- 카드 3: 솔루션 미도입 -->
+            <div class="stat-card" id="stat-adoption" style="grid-column: span 2;">
+              <div class="stat-card__icon" style="color: var(--clv-navy); margin-bottom: var(--space-4); display: flex; justify-content: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-briefcase"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+              </div>
+              <span class="stat-card__number stat-number" data-target="85" data-suffix="%+">0</span>
+              <p class="stat-card__label">무역 컴플라이언스 통합 자동화 솔루션 미도입 국내 중소기업 비율</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 핵심 인사이트 인용구 -->
+        <blockquote class="problem-quote animate-on-scroll" style="font-size: var(--text-xl); line-height: var(--leading-relaxed); font-weight: 500; text-align: center; max-width: 650px; margin: var(--space-12) auto 0; padding: var(--space-4) 0; border-top: 1px solid var(--surface-glass-border); border-bottom: 1px solid var(--surface-glass-border); color: var(--text-primary);">
+          "문제는 정보가 없는 게 아니라, <strong>해석할 수 없다는 것.</strong>"
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         핵심 기능 섹션
+         - 탭 기반 인터랙티브 데모: 스캐너, 알림, HS 코드 챗 (BEM 매핑 완벽)
+         ========================================================== -->
+    <section id="features" class="features">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">핵심 기능 데모</h2>
+
+        <!-- 탭 내비게이션 -->
+        <div class="features__tabs" role="tablist" aria-label="기능 탭">
+          <button class="features__tab active" id="tab-scanner" data-tab="panel-scanner" role="tab" aria-selected="true" aria-controls="panel-scanner">
+            통관 리스크 스캐너
+          </button>
+          <button class="features__tab" id="tab-alerts" data-tab="panel-alerts" role="tab" aria-selected="false" aria-controls="panel-alerts">
+            규제 변경 알림 센터
+          </button>
+          <button class="features__tab" id="tab-hscode" data-tab="panel-hscode" role="tab" aria-selected="false" aria-controls="panel-hscode">
+            HS 코드 분류 어시스턴트
+          </button>
+        </div>
+
+        <!-- 탭 패널 컨테이너 -->
+        <div class="feature-panels">
+
+          <!-- ── 패널 1: 통관 리스크 스캐너 ── -->
+          <div class="features__panel active" id="panel-scanner" role="tabpanel" aria-labelledby="tab-scanner">
+            <div class="risk-scanner">
+              <!-- 입력 폼 -->
+              <form class="risk-scanner__form" id="scanner-form" aria-label="리스크 스캔 입력">
+                <div style="flex: 1; min-width: 150px; display: flex; flex-direction: column; gap: 6px;">
+                  <label style="font-size: 11px; font-weight: 700; color: var(--text-secondary); text-transform: uppercase;">수출 품목</label>
+                  <select class="risk-scanner__input" name="product" required>
+                    <option value="" disabled selected>품목 선택</option>
+                    <option value="battery">리튬이온 배터리</option>
+                    <option value="jacket">아웃도어 재킷</option>
+                    <option value="cosmetics">화장품</option>
+                  </select>
+                </div>
+                <div style="flex: 1; min-width: 120px; display: flex; flex-direction: column; gap: 6px;">
+                  <label style="font-size: 11px; font-weight: 700; color: var(--text-secondary); text-transform: uppercase;">출발 국가</label>
+                  <select class="risk-scanner__input" name="export-country">
+                    <option value="kr">🇰🇷 한국 (South Korea)</option>
+                  </select>
+                </div>
+                <div style="flex: 1; min-width: 150px; display: flex; flex-direction: column; gap: 6px;">
+                  <label style="font-size: 11px; font-weight: 700; color: var(--text-secondary); text-transform: uppercase;">도착 국가</label>
+                  <select class="risk-scanner__input" name="import-country" required>
+                    <option value="" disabled selected>수입국 선택</option>
+                    <option value="us">🇺🇸 미국</option>
+                    <option value="vn">🇻🇳 베트남</option>
+                    <option value="cn">🇨🇳 중국</option>
+                  </select>
+                </div>
+                <button type="button" id="scan-btn" class="risk-scanner__btn" style="align-self: flex-end; margin-bottom: 2px;">스캔 시작</button>
+              </form>
+
+              <!-- 스캔 결과 표시 영역 -->
+              <div class="risk-scanner__result" id="scanner-result" style="min-height: 180px; display: flex; align-items: center; justify-content: center;">
+                <div style="text-align: center; color: var(--text-tertiary);">
+                  <div style="font-size: 32px; margin-bottom: 8px;">🔍</div>
+                  <p style="font-size: var(--text-sm); font-weight: 500;">수출 품목과 도착 국가를 골라 스캐너를 테스트해 보세요</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── 패널 2: 규제 변경 알림 센터 ── -->
+          <div class="features__panel" id="panel-alerts" role="tabpanel" aria-labelledby="tab-alerts">
+            <div class="regulation-alerts">
+              <!-- 알림 카드 1 -->
+              <article class="alert-card" id="alert-fda">
+                <span class="alert-card__badge alert-card__badge--red">긴급</span>
+                <div class="alert-card__content" style="text-align: left; width: 100%;">
+                  <h3 class="alert-card__title">FDA 식품 시설 등록 갱신 요건 변경</h3>
+                  <p class="alert-card__desc">미국 FDA 규제 최신 개정본 발효에 따른 시설 갱신 기준 강화 (대상 HS: 1601~1605)</p>
+                  <span class="alert-card__date">미국 D-18</span>
+                </div>
+              </article>
+
+              <!-- 알림 카드 2 -->
+              <article class="alert-card" id="alert-textile">
+                <span class="alert-card__badge alert-card__badge--amber">주의</span>
+                <div class="alert-card__content" style="text-align: left; width: 100%;">
+                  <h3 class="alert-card__title">섬유제품 원산지 표시 기준 강화</h3>
+                  <p class="alert-card__desc">한-베트남 FTA 규정 및 세관 원산지 위조 단속 강화 조치에 따른 섬유 증빙 라벨 부착 요건</p>
+                  <span class="alert-card__date">베트남 D-45</span>
+                </div>
+              </article>
+
+              <!-- 알림 카드 3 -->
+              <article class="alert-card" id="alert-cosmetics">
+                <span class="alert-card__badge alert-card__badge--green">참고</span>
+                <div class="alert-card__content" style="text-align: left; width: 100%;">
+                  <h3 class="alert-card__title">화장품 성분 신고 및 비안 서식 변경</h3>
+                  <p class="alert-card__desc">중국 NMPA 신규 화장품 비안 절차 개정 및 효능 검증 데이터 요구 항목 상세 확인</p>
+                  <span class="alert-card__date">중국 D-90</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- ── 패널 3: HS 코드 분류 어시스턴트 ── -->
+          <div class="features__panel" id="panel-hscode" role="tabpanel" aria-labelledby="tab-hscode">
+            <div class="hscode-layout">
+              <!-- AI HS Code Chat Premium Container -->
+              <div class="hs-chat" style="text-align: left;">
+                <div class="hs-chat__header">
+                  <span class="hs-chat__status-dot"></span>
+                  <span>Clover HS Code AI Assistant</span>
+                </div>
+                
+                <!-- Messages Area -->
+                <div class="hs-chat__messages" id="chat-container" aria-live="polite" aria-label="HS 코드 분류 챗봇" style="height: 280px; overflow-y: auto;">
+                  <!-- JS dynamically inserts chat messages here -->
+                  <div class="chat-bubble chat-bubble--ai">
+                    안녕하세요! 수출하려는 품목의 특징이나 재질을 알려주시면 가장 어울리는 HS 코드와 예상 관세를 시뮬레이션해 드립니다. 아래 프리셋 중 하나를 눌러 시범 작동해 보세요!
+                  </div>
+                </div>
+
+                <!-- Input area / presets -->
+                <div class="hs-chat__input-area">
+                  <div class="chat-presets" id="chat-presets" style="display: flex; gap: var(--space-2); width: 100%; flex-wrap: wrap;">
+                    <button class="btn btn-preset" data-question="jacket" id="preset-jacket" style="flex: 1; min-width: 150px; font-size: 11px; padding: 6px 12px; background: #FFFFFF; border: 1px solid var(--surface-glass-border); border-radius: var(--radius-full); font-weight: 500; cursor: pointer;">🧥 방수 재킷 HS 코드</button>
+                    <button class="btn btn-preset" data-question="battery" id="preset-battery" style="flex: 1; min-width: 150px; font-size: 11px; padding: 6px 12px; background: #FFFFFF; border: 1px solid var(--surface-glass-border); border-radius: var(--radius-full); font-weight: 500; cursor: pointer;">🔋 리튬이온 배터리 분류</button>
+                    <button class="btn btn-preset" data-question="cosmetics" id="preset-cosmetics" style="flex: 1; min-width: 150px; font-size: 11px; padding: 6px 12px; background: #FFFFFF; border: 1px solid var(--surface-glass-border); border-radius: var(--radius-full); font-weight: 500; cursor: pointer;">💄 화장품 중국 수출 요건</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /.feature-panels -->
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         데이터 소스 섹션
+         - 공공 데이터 기반 신뢰성 어필
+         - BEM 클래스 매핑 완료 및 이모지 -> 고해상도 SVG 아이콘 교체
+         ========================================================== -->
+    <section id="data" class="data-sources">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">신뢰할 수 있는 데이터 소스</h2>
+        <p class="section-subtitle animate-on-scroll" style="color: var(--text-secondary); text-align: center; margin-top: -20px; margin-bottom: var(--space-12);">정부 기관 및 국제기구 공식 무역 API 실시간 연동</p>
+
+        <div class="data-sources__grid">
+          <!-- 카드 1 -->
+          <article class="source-card animate-on-scroll" id="source-regulation">
+            <div class="source-card__icon" style="color: var(--clv-green);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file-text"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            </div>
+            <h3 class="source-card__title">무역 장벽 규제</h3>
+            <p class="source-card__desc">WTO ePing (SPS/TBT 무역 기술 장벽 데이터베이스 API)<br><span style="font-size: 11px; opacity: 0.8; color: var(--text-tertiary);">글로벌 180개국 최신 규제 정보 연동</span></p>
+          </article>
+
+          <!-- 카드 2 -->
+          <article class="source-card animate-on-scroll" id="source-tariff">
+            <div class="source-card__icon" style="color: var(--clv-green);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="feather feather-dollar-sign"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+            </div>
+            <h3 class="source-card__title">공식 협정 세율</h3>
+            <p class="source-card__desc">대한민국 관세청 수출입무역통계 API & ITC Market Access Map<br><span style="font-size: 11px; opacity: 0.8; color: var(--text-tertiary);">한-미, 한-베트남 FTA 등 최신 가용 세율 계산</span></p>
+          </article>
+
+          <!-- 카드 3 -->
+          <article class="source-card animate-on-scroll" id="source-risk">
+            <div class="source-card__icon" style="color: var(--clv-green);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="feather feather-alert-triangle"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+            </div>
+            <h3 class="source-card__title">외교부 치안 리스크</h3>
+            <p class="source-card__desc">외교통상부 해외안전정보 실시간 알림 경보 API<br><span style="font-size: 11px; opacity: 0.8; color: var(--text-tertiary);">수출 목적지 및 경유지 리스크 상황 자동 판정</span></p>
+          </article>
+
+          <!-- 카드 4 -->
+          <article class="source-card animate-on-scroll" id="source-hscode">
+            <div class="source-card__icon" style="color: var(--clv-green);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="feather feather-tag"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+            </div>
+            <h3 class="source-card__title">관세청 분류 판례</h3>
+            <p class="source-card__desc">관세평가분류원 공식 품목분류 결정사례 DB<br><span style="font-size: 11px; opacity: 0.8; color: var(--text-tertiary);">WCO 품목분류 해설서 기반 최적 품목 매칭</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         사용 전후 비교 섹션
+         - Clover 도입 전후의 업무 프로세스 비교
+         - BEM 클래스 완벽 적용
+         ========================================================== -->
+    <section id="comparison" class="comparison">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Clover Trade 사용 전후 비교</h2>
+
+        <div class="comparison__grid">
+          <!-- Clover 없이: 15일 실패 시나리오 -->
+          <div class="comparison__column comparison__column--before animate-on-scroll" id="comparison-before">
+            <span class="comparison__label">BEFORE</span>
+            <h3 class="comparison__title">기존 무역 업무 프로세스</h3>
+            <ol class="comparison__list">
+              <li class="comparison__item">
+                <strong style="display: block; font-family: var(--font-heading); color: var(--text-primary); font-size: 12px; text-transform: uppercase;">Day 1</strong>
+                수출 제품 규제 정보를 포탈에 검색 및 조각 정보 수집
+              </li>
+              <li class="comparison__item">
+                <strong style="display: block; font-family: var(--font-heading); color: var(--text-primary); font-size: 12px; text-transform: uppercase;">Day 3</strong>
+                개인 블로그/지식인 등 비공식 정보에 근거한 부정확한 예측
+              </li>
+              <li class="comparison__item">
+                <strong style="display: block; font-family: var(--font-heading); color: var(--text-primary); font-size: 12px; text-transform: uppercase;">Day 5</strong>
+                전문가 상담 수배 및 관세사 답변 대기로 일정 지연
+              </li>
+              <li class="comparison__item">
+                <strong style="display: block; font-family: var(--font-heading); color: var(--text-primary); font-size: 12px; text-transform: uppercase;">Day 8</strong>
+                오분류된 지식에 근거해 미비한 서류 구비 후 임의 선적
+              </li>
+              <li class="comparison__item" style="color: var(--alert-red-text); font-weight: 500;">
+                <strong style="display: block; font-family: var(--font-heading); color: var(--alert-red-text); font-size: 12px; text-transform: uppercase;">Day 15</strong>
+                ❌ 현지 도착 시 통관 거부 및 보관료/반송 추가비용 발생
+              </li>
+            </ol>
+          </div>
+
+          <!-- Clover 사용: 1일 성공 시나리오 -->
+          <div class="comparison__column comparison__column--after animate-on-scroll" id="comparison-after">
+            <span class="comparison__label">AFTER</span>
+            <h3 class="comparison__title">Clover AI 기반 업무 프로세스</h3>
+            <ol class="comparison__list">
+              <li class="comparison__item">
+                <strong style="display: block; font-family: var(--font-heading); color: var(--clv-green); font-size: 12px; text-transform: uppercase;">10분</strong>
+                Clover 품목 및 수입국 스캔을 통해 실시간 통관 리스크 판독 완료
+              </li>
+              <li class="comparison__item">
+                <strong style="display: block; font-family: var(--font-heading); color: var(--clv-green); font-size: 12px; text-transform: uppercase;">20분</strong>
+                AI가 스캔 결과에 부합하는 서류 체크리스트 자동 작성 및 다운로드
+              </li>
+              <li class="comparison__item">
+                <strong style="display: block; font-family: var(--font-heading); color: var(--clv-green); font-size: 12px; text-transform: uppercase;">1시간</strong>
+                필요 요건을 완벽하게 갖춘 뒤 세관 제출 서류 검수 완료
+              </li>
+              <li class="comparison__item">
+                <strong style="display: block; font-family: var(--font-heading); color: var(--clv-green); font-size: 12px; text-transform: uppercase;">Day 1</strong>
+                ✅ 안전 선적 및 100% 무사고 즉시 세관 통관 성공
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         CTA (행동 유도) 섹션
+         ========================================================== -->
+    <section id="cta" class="cta">
+      <div class="container cta-container">
+        <div class="cta__content">
+          <h2 class="cta__title animate-on-scroll">다음 선적, 통관 거부 없이 보내세요.</h2>
+          <p class="cta__subtitle animate-on-scroll">무료로 시작 · 신용카드 불필요 · 10분 안에 첫 스캔</p>
+          <div class="cta__actions animate-on-scroll">
+            <a href="#" class="btn btn-cta-primary" id="cta-start" style="padding: var(--space-4) var(--space-10); font-weight: 700; border-radius: var(--radius-full);">무료로 시작하기</a>
+            <a href="#" class="btn btn-cta-secondary" id="cta-demo" style="padding: var(--space-4) var(--space-10); font-weight: 600; border-radius: var(--radius-full);">데모 요청하기</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       푸터 (BEM 완벽 적용)
+       ============================================================ -->
+  <footer class="footer" id="footer">
+    <div class="container footer__grid">
+      <!-- 브랜드 설명 영역 -->
+      <div class="footer__brand-desc">
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+          <img src="assets/clover_brand1.png" alt="Clover 로고" class="footer-logo" width="32" height="32">
+          <span style="font-family: var(--font-heading); font-weight: 700; font-size: 16px; color: var(--text-primary);">Clover Trade</span>
+        </div>
+        <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.6; max-width: 320px;">
+          중소기업 무역 성공을 돕는 인공지능 기반 컴플라이언스 인텔리전스 소프트웨어 솔루션.
+        </p>
+      </div>
+
+      <!-- 내비게이션 링크 영역 -->
+      <div style="display: flex; gap: var(--space-12); flex-wrap: wrap;">
+        <div>
+          <h4 class="footer__heading">메뉴</h4>
+          <ul class="footer__links" role="list">
+            <li><a href="#problem" class="footer__link">서비스 소개</a></li>
+            <li><a href="#features" class="footer__link">핵심 기능</a></li>
+            <li><a href="#data" class="footer__link">데이터 인프라</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">고객 지원</h4>
+          <address style="font-style: normal;">
+            <ul class="footer__links" role="list">
+              <li><a href="mailto:hello@clovertrade.kr" class="footer__link">hello@clovertrade.kr</a></li>
+              <li><a href="#" class="footer__link">이용 약관</a></li>
+            </ul>
+          </address>
+        </div>
+      </div>
+    </div>
+
+    <!-- 하단 라이선스 라인 -->
+    <div class="container footer__bottom" style="border-top: 1px solid var(--surface-glass-border); padding-top: var(--space-6); margin-top: var(--space-12); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+      <p class="footer__copyright" style="font-size: 12px; color: var(--text-tertiary); margin: 0;">&copy; 2026 Clover Trade. All rights reserved.</p>
+      <div class="footer__bottom-links" style="display: flex; gap: var(--space-4); font-size: 12px; color: var(--text-tertiary);">
+        <span>Designed by Premium Light Design System</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 메인 인터랙션 스크립트 -->
+  <script src="js/app.js"></script>
+</body>
+</html>

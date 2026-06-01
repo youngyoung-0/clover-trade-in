@@ -950,27 +950,16 @@ section {
 
 .data-sources__grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 1fr 1fr; /* 가로세로 2x2 격자 구조 고정 */
   gap: var(--space-8);
   position: relative;
+  max-width: 960px; /* 대화면에서 가로로 너무 벌어지는 현상 차단 */
+  margin: 0 auto;
 }
 
-/* 카드 사이 장식 연결선 */
+/* 카드 사이 장식 연결선 - 2x2 격자 정렬에는 미적으로 맞지 않으므로 비활성화 */
 .data-sources__grid::before {
-  content: '';
-  position: absolute;
-  top: 50%;
-  left: 10%;
-  right: 10%;
-  height: 1px;
-  background: linear-gradient(90deg,
-    transparent,
-    var(--surface-glass-border),
-    var(--clv-green-light),
-    var(--surface-glass-border),
-    transparent
-  );
-  z-index: 0;
+  display: none;
 }
 
 .source-card {
@@ -1418,6 +1407,19 @@ section {
 
   .problem__stats {
     grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+  }
+
+  .stat-card {
+    padding: var(--space-4) !important;
+  }
+
+  .stat-card__number {
+    font-size: var(--text-3xl) !important;
+  }
+
+  .stat-card__label {
+    font-size: var(--text-xs) !important;
   }
 
   /* 기능 탭 */
@@ -1774,4 +1776,35 @@ select,
 
 ::-webkit-scrollbar-thumb:hover {
   background: var(--text-tertiary);
+}
+
+/* ────────────────────────────────────────────────────────────
+   10. Research Brief Card Wide-Symmetry Custom Responsive
+   ──────────────────────────────────────────────────────────── */
+.research-brief-card {
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.research-brief-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md) !important;
+}
+
+@media (max-width: 768px) {
+  .research-brief-card {
+    padding: var(--space-5) !important;
+  }
+  
+  /* 모바일 1열 전환 시 보더 및 패딩 정렬 */
+  .research-brief-card div[style*="display: grid"] {
+    grid-template-columns: 1fr !important;
+    gap: var(--space-3) !important;
+  }
+  
+  .research-brief-card div[style*="border-left"] {
+    border-left: none !important;
+    border-top: 1px solid rgba(226, 232, 240, 0.5) !important;
+    padding-left: 0 !important;
+    padding-top: var(--space-3) !important;
+  }
 }

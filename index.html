@@ -500,8 +500,7 @@
                       <input
                         type="checkbox"
                         checked
-                        disabled
-                        style="accent-color: var(--clv-green)"
+                        style="accent-color: var(--clv-green); cursor: pointer"
                       />
                       UN38.3 시험성적서
                     </label>
@@ -518,8 +517,7 @@
                       <input
                         type="checkbox"
                         checked
-                        disabled
-                        style="accent-color: var(--clv-green)"
+                        style="accent-color: var(--clv-green); cursor: pointer"
                       />
                       안전데이터시트(MSDS)
                     </label>
@@ -533,7 +531,11 @@
                         font-weight: 500;
                       "
                     >
-                      <input type="checkbox" disabled /> 위험물 포장증명서
+                      <input
+                        type="checkbox"
+                        style="accent-color: var(--clv-green); cursor: pointer"
+                      />
+                      위험물 포장증명서
                     </label>
                     <label
                       style="
@@ -545,7 +547,11 @@
                         font-weight: 500;
                       "
                     >
-                      <input type="checkbox" disabled /> 전략물자 수출허가서
+                      <input
+                        type="checkbox"
+                        style="accent-color: var(--clv-green); cursor: pointer"
+                      />
+                      전략물자 수출허가서
                     </label>
                   </div>
                 </div>
@@ -640,182 +646,389 @@
             </div>
 
             <!-- 우측 컬럼: 핵심 통계 카드 (실제 데이터 및 2x2 대칭형 그리드) -->
-            <div class="problem__stats animate-on-scroll" style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6);">
+            <div
+              class="problem__stats animate-on-scroll"
+              style="
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: var(--space-6);
+                align-items: stretch;
+              "
+            >
               <!-- 카드 1: KOTRA & 산업부 -->
-              <div class="stat-card" id="stat-kotra" style="padding: var(--space-6); background: var(--surface-glass); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--surface-glass-border); border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-sm); transition: transform var(--transition-base), box-shadow var(--transition-base);">
-                <div
-                  class="stat-card__icon"
+              <div
+                class="stat-card"
+                id="stat-kotra"
+                style="
+                  padding: var(--space-6);
+                  background: var(--surface-glass);
+                  backdrop-filter: blur(16px);
+                  -webkit-backdrop-filter: blur(16px);
+                  border: 1px solid var(--surface-glass-border);
+                  border-radius: var(--radius-lg);
+                  text-align: center;
+                  box-shadow: var(--shadow-sm);
+                  transition:
+                    transform var(--transition-base),
+                    box-shadow var(--transition-base);
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: space-between;
+                  height: 100%;
+                "
+              >
+                <div>
+                  <div
+                    class="stat-card__icon"
+                    style="
+                      color: var(--clv-green);
+                      margin-bottom: var(--space-4);
+                      display: flex;
+                      justify-content: center;
+                    "
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="32"
+                      height="32"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-package"
+                    >
+                      <line x1="16.5" y1="9.4" x2="7.5" y2="4.21"></line>
+                      <path
+                        d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"
+                      ></path>
+                      <polyline
+                        points="3.27 6.96 12 12.01 20.73 6.96"
+                      ></polyline>
+                      <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                    </svg>
+                  </div>
+                  <span
+                    class="stat-card__number stat-number"
+                    data-target="3022"
+                    data-suffix="건"
+                    style="
+                      font-family: var(--font-heading);
+                      font-size: var(--text-4xl);
+                      font-weight: 800;
+                      color: var(--clv-navy);
+                      line-height: 1;
+                      margin-bottom: var(--space-2);
+                    "
+                    >0</span
+                  >
+                  <p
+                    class="stat-card__label"
+                    style="
+                      font-size: var(--text-sm);
+                      font-weight: 700;
+                      color: var(--text-primary);
+                      margin-bottom: var(--space-2);
+                      line-height: 1.3;
+                    "
+                  >
+                    관세 대응 119 상담 접수
+                  </p>
+                </div>
+                <p
                   style="
-                    color: var(--clv-green);
-                    margin-bottom: var(--space-4);
-                    display: flex;
-                    justify-content: center;
+                    font-size: 11px;
+                    color: hsl(215, 25%, 27%);
+                    margin: 0;
+                    line-height: 1.4;
+                    font-weight: 500;
                   "
                 >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="32"
-                    height="32"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    class="feather feather-package"
-                  >
-                    <line x1="16.5" y1="9.4" x2="7.5" y2="4.21"></line>
-                    <path
-                      d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"
-                    ></path>
-                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
-                    <line x1="12" y1="22.08" x2="12" y2="12"></line>
-                  </svg>
-                </div>
-                <span
-                  class="stat-card__number stat-number"
-                  data-target="3022"
-                  data-suffix="건"
-                  style="font-family: var(--font-heading); font-size: var(--text-4xl); font-weight: 800; color: var(--clv-navy); line-height: 1; margin-bottom: var(--space-2);"
-                  >0</span
-                >
-                <p class="stat-card__label" style="font-size: var(--text-sm); font-weight: 700; color: var(--text-primary); margin-bottom: var(--space-2);">
-                  관세 대응 119 상담 접수
-                </p>
-                <p style="font-size: 11px; color: var(--text-secondary); margin: 0; line-height: 1.4;">
-                  산업부·KOTRA '범부처 비상수출대책' 운영 상담 사례 (2.18 ~ 4.18, 약 2개월 간)
+                  산업부·KOTRA '범부처 비상수출대책' 운영 상담 사례 (2.18 ~
+                  4.18, 약 2개월 간)
                 </p>
               </div>
 
               <!-- 카드 2: 경기도 수출기업 피해율 -->
-              <div class="stat-card" id="stat-damage" style="padding: var(--space-6); background: var(--surface-glass); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--surface-glass-border); border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-sm); transition: transform var(--transition-base), box-shadow var(--transition-base);">
-                <div
-                  class="stat-card__icon"
+              <div
+                class="stat-card"
+                id="stat-damage"
+                style="
+                  padding: var(--space-6);
+                  background: var(--surface-glass);
+                  backdrop-filter: blur(16px);
+                  -webkit-backdrop-filter: blur(16px);
+                  border: 1px solid var(--surface-glass-border);
+                  border-radius: var(--radius-lg);
+                  text-align: center;
+                  box-shadow: var(--shadow-sm);
+                  transition:
+                    transform var(--transition-base),
+                    box-shadow var(--transition-base);
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: space-between;
+                  height: 100%;
+                "
+              >
+                <div>
+                  <div
+                    class="stat-card__icon"
+                    style="
+                      color: var(--clv-green);
+                      margin-bottom: var(--space-4);
+                      display: flex;
+                      justify-content: center;
+                    "
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="32"
+                      height="32"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-clipboard"
+                    >
+                      <path
+                        d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"
+                      ></path>
+                      <rect
+                        x="8"
+                        y="2"
+                        width="8"
+                        height="4"
+                        rx="1"
+                        ry="1"
+                      ></rect>
+                    </svg>
+                  </div>
+                  <span
+                    class="stat-card__number stat-card__number--green stat-number"
+                    data-target="47"
+                    data-suffix="%"
+                    style="
+                      font-family: var(--font-heading);
+                      font-size: var(--text-4xl);
+                      font-weight: 800;
+                      color: var(--clv-green);
+                      line-height: 1;
+                      margin-bottom: var(--space-2);
+                    "
+                    >0</span
+                  >
+                  <p
+                    class="stat-card__label"
+                    style="
+                      font-size: var(--text-sm);
+                      font-weight: 700;
+                      color: var(--text-primary);
+                      margin-bottom: var(--space-2);
+                      line-height: 1.3;
+                    "
+                  >
+                    미국 고관세 피해 체감 및 우려
+                  </p>
+                </div>
+                <p
                   style="
-                    color: var(--clv-green);
-                    margin-bottom: var(--space-4);
-                    display: flex;
-                    justify-content: center;
+                    font-size: 11px;
+                    color: hsl(215, 25%, 27%);
+                    margin: 0;
+                    line-height: 1.4;
+                    font-weight: 500;
                   "
                 >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="32"
-                    height="32"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    class="feather feather-clipboard"
-                  >
-                    <path
-                      d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"
-                    ></path>
-                    <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
-                  </svg>
-                </div>
-                <span
-                  class="stat-card__number stat-card__number--green stat-number"
-                  data-target="47"
-                  data-suffix="%"
-                  style="font-family: var(--font-heading); font-size: var(--text-4xl); font-weight: 800; color: var(--clv-green); line-height: 1; margin-bottom: var(--space-2);"
-                  >0</span
-                >
-                <p class="stat-card__label" style="font-size: var(--text-sm); font-weight: 700; color: var(--text-primary); margin-bottom: var(--space-2);">
-                  미국 고관세 피해 체감 및 우려
-                </p>
-                <p style="font-size: 11px; color: var(--text-secondary); margin: 0; line-height: 1.4;">
-                  경과원 수출 중소기업 300개사 조사. 관세장벽에 따른 가격경쟁력 악화 체감.
+                  경과원 수출 중소기업 300개사 조사. 관세장벽에 따른 가격경쟁력
+                  악화 체감.
                 </p>
               </div>
 
               <!-- 카드 3: 인도네시아 포워더 실제 피해사례 -->
-              <div class="stat-card" id="stat-indonesia" style="padding: var(--space-6); background: var(--surface-glass); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--surface-glass-border); border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-sm); transition: transform var(--transition-base), box-shadow var(--transition-base);">
-                <div
-                  class="stat-card__icon"
+              <div
+                class="stat-card"
+                id="stat-indonesia"
+                style="
+                  padding: var(--space-6);
+                  background: var(--surface-glass);
+                  backdrop-filter: blur(16px);
+                  -webkit-backdrop-filter: blur(16px);
+                  border: 1px solid var(--surface-glass-border);
+                  border-radius: var(--radius-lg);
+                  text-align: center;
+                  box-shadow: var(--shadow-sm);
+                  transition:
+                    transform var(--transition-base),
+                    box-shadow var(--transition-base);
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: space-between;
+                  height: 100%;
+                "
+              >
+                <div>
+                  <div
+                    class="stat-card__icon"
+                    style="
+                      color: var(--clv-navy);
+                      margin-bottom: var(--space-4);
+                      display: flex;
+                      justify-content: center;
+                    "
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="32"
+                      height="32"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-dollar-sign"
+                    >
+                      <line x1="12" y1="1" x2="12" y2="23"></line>
+                      <path
+                        d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"
+                      ></path>
+                    </svg>
+                  </div>
+                  <span
+                    class="stat-card__number stat-number"
+                    data-target="2.82"
+                    data-suffix="억 IDR"
+                    style="
+                      font-family: var(--font-heading);
+                      font-size: var(--text-4xl);
+                      font-weight: 800;
+                      color: var(--clv-navy);
+                      line-height: 1;
+                      margin-bottom: var(--space-2);
+                    "
+                    >0</span
+                  >
+                  <p
+                    class="stat-card__label"
+                    style="
+                      font-size: var(--text-sm);
+                      font-weight: 700;
+                      color: var(--text-primary);
+                      margin-bottom: var(--space-2);
+                      line-height: 1.3;
+                    "
+                  >
+                    문서 반려(NPP) 추가 손실 비용
+                  </p>
+                </div>
+                <p
                   style="
-                    color: var(--clv-navy);
-                    margin-bottom: var(--space-4);
-                    display: flex;
-                    justify-content: center;
+                    font-size: 11px;
+                    color: hsl(215, 25%, 27%);
+                    margin: 0;
+                    line-height: 1.4;
+                    font-weight: 500;
                   "
                 >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="32"
-                    height="32"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    class="feather feather-dollar-sign"
-                  >
-                    <line x1="12" y1="1" x2="12" y2="23"></line>
-                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
-                  </svg>
-                </div>
-                <span
-                  class="stat-card__number stat-number"
-                  data-target="2.82"
-                  data-suffix="억 IDR"
-                  style="font-family: var(--font-heading); font-size: var(--text-4xl); font-weight: 800; color: var(--clv-navy); line-height: 1; margin-bottom: var(--space-2);"
-                  >0</span
-                >
-                <p class="stat-card__label" style="font-size: var(--text-sm); font-weight: 700; color: var(--text-primary); margin-bottom: var(--space-2);">
-                  문서 반려(NPP) 추가 손실 비용
-                </p>
-                <p style="font-size: 11px; color: var(--text-secondary); margin: 0; line-height: 1.4;">
-                  2024 상반기 누적 (<strong>한화 약 2,400만 원</strong>). HS코드 오매칭 및 서류 미비에 따른 행정벌금·창고료.
+                  2024 상반기 누적 (<strong>한화 약 2,400만 원</strong>). HS코드
+                  오매칭 및 서류 미비에 따른 행정벌금·창고료.
                 </p>
               </div>
 
               <!-- 카드 4: 비관세장벽(TBT) 영향 -->
-              <div class="stat-card" id="stat-tbt" style="padding: var(--space-6); background: var(--surface-glass); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--surface-glass-border); border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-sm); transition: transform var(--transition-base), box-shadow var(--transition-base);">
-                <div
-                  class="stat-card__icon"
+              <div
+                class="stat-card"
+                id="stat-tbt"
+                style="
+                  padding: var(--space-6);
+                  background: var(--surface-glass);
+                  backdrop-filter: blur(16px);
+                  -webkit-backdrop-filter: blur(16px);
+                  border: 1px solid var(--surface-glass-border);
+                  border-radius: var(--radius-lg);
+                  text-align: center;
+                  box-shadow: var(--shadow-sm);
+                  transition:
+                    transform var(--transition-base),
+                    box-shadow var(--transition-base);
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: space-between;
+                  height: 100%;
+                "
+              >
+                <div>
+                  <div
+                    class="stat-card__icon"
+                    style="
+                      color: var(--clv-green);
+                      margin-bottom: var(--space-4);
+                      display: flex;
+                      justify-content: center;
+                    "
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="32"
+                      height="32"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-trending-down"
+                    >
+                      <polyline points="23 18 13.5 8.5 8.5 13.5 1 6"></polyline>
+                      <polyline points="17 18 23 18 23 12"></polyline>
+                    </svg>
+                  </div>
+                  <span
+                    class="stat-card__number stat-card__number--green stat-number"
+                    data-target="0.15"
+                    data-suffix="% ↓"
+                    style="
+                      font-family: var(--font-heading);
+                      font-size: var(--text-4xl);
+                      font-weight: 800;
+                      color: var(--clv-green);
+                      line-height: 1;
+                      margin-bottom: var(--space-2);
+                    "
+                    >0</span
+                  >
+                  <p
+                    class="stat-card__label"
+                    style="
+                      font-size: var(--text-sm);
+                      font-weight: 700;
+                      color: var(--text-primary);
+                      margin-bottom: var(--space-2);
+                      line-height: 1.3;
+                    "
+                  >
+                    TBT 증가 시 수출 감소 영향
+                  </p>
+                </div>
+                <p
                   style="
-                    color: var(--clv-green);
-                    margin-bottom: var(--space-4);
-                    display: flex;
-                    justify-content: center;
+                    font-size: 11px;
+                    color: hsl(215, 25%, 27%);
+                    margin: 0;
+                    line-height: 1.4;
+                    font-weight: 500;
                   "
                 >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="32"
-                    height="32"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    class="feather feather-trending-down"
-                  >
-                    <polyline points="23 18 13.5 8.5 8.5 13.5 1 6"></polyline>
-                    <polyline points="17 18 23 18 23 12"></polyline>
-                  </svg>
-                </div>
-                <span
-                  class="stat-card__number stat-card__number--green stat-number"
-                  data-target="0.15"
-                  data-suffix="% ↓"
-                  style="font-family: var(--font-heading); font-size: var(--text-4xl); font-weight: 800; color: var(--clv-green); line-height: 1; margin-bottom: var(--space-2);"
-                  >0</span
-                >
-                <p class="stat-card__label" style="font-size: var(--text-sm); font-weight: 700; color: var(--text-primary); margin-bottom: var(--space-2);">
-                  TBT 증가 시 수출 감소 영향
-                </p>
-                <p style="font-size: 11px; color: var(--text-secondary); margin: 0; line-height: 1.4;">
-                  기술무역장벽 1% 증가 시 고소득국 수출 0.15% 감소(중소득국 0.13% 감소). 규제 정보 격차가 수출 타격으로 직결.
+                  기술무역장벽 1% 증가 시 고소득국 수출 0.15% 감소(중소득국
+                  0.13% 감소). 규제 정보 격차가 수출 타격으로 직결.
                 </p>
               </div>
 
-              <!-- 신뢰도 강화 실제 사진: 컨테이너선 -->
+              <!-- 신뢰도 강화 실제 사진: 컨테이너선 (우측 통계 그리드의 하단을 단단히 마감) -->
               <div
                 class="problem__image-card animate-on-scroll"
                 style="
@@ -868,70 +1081,130 @@
                       line-height: 1.5;
                     "
                   >
-                    세계 각국의 비관세 장벽(TBT/SPS) 및 통관 서류 변경 고시는 해마다 폭증하고 있으며, 사전 검증 실패는 고스란히 기업의 물류 비용 손실로 귀결됩니다.
+                    세계 각국의 비관세 장벽(TBT/SPS) 및 통관 서류 변경 고시는
+                    해마다 폭증하고 있으며, 사전 검증 실패는 고스란히 기업의
+                    물류 비용 손실로 귀결됩니다.
                   </p>
-                </div>
-              </div>
-
-              <!-- 학술 실증 연구: 무역장벽 대응역량(TBRC) 리서치 브리프 (신규) -->
-              <div
-                class="research-brief-card animate-on-scroll"
-                style="
-                  grid-column: span 2;
-                  background: var(--surface-glass);
-                  backdrop-filter: blur(16px);
-                  -webkit-backdrop-filter: blur(16px);
-                  border: 1px solid var(--surface-glass-border);
-                  border-radius: var(--radius-lg);
-                  padding: var(--space-6);
-                  box-shadow: var(--shadow-sm);
-                  text-align: left;
-                  margin-top: 4px;
-                "
-              >
-                <div style="display: flex; align-items: center; gap: 8px; margin-bottom: var(--space-3);">
-                  <span style="font-size: var(--text-lg); line-height: 1;">💡</span>
-                  <h4 style="font-size: 14px; font-weight: 700; color: var(--clv-navy); margin: 0;">
-                    학술 실증 분석: 중소기업의 무역장벽 대응역량(TBRC) 격차
-                  </h4>
-                </div>
-                <p style="font-size: 12px; line-height: 1.6; color: var(--text-primary); margin-bottom: var(--space-3); font-weight: 500;">
-                  한국 교역상대국 57개국 데이터 및 국내 수출 중소기업 209개사 설문 실증 연구에 따르면, 
-                  <strong>전담 수출부서가 구축된 기업이 없는 기업보다 무역장벽 대응역량(TBRC)이 유의하게 높은 수준</strong>으로 드러났습니다.
-                </p>
-                <div style="display: grid; grid-template-columns: 1fr; gap: 8px; background: rgba(255, 255, 255, 0.5); padding: var(--space-3); border-radius: var(--radius-md); border: 1px solid rgba(226, 232, 240, 0.8);">
-                  <div style="display: flex; gap: var(--space-2); align-items: flex-start; font-size: 11px; line-height: 1.5; color: var(--text-secondary);">
-                    <span style="color: var(--clv-green); font-weight: bold;">✔</span>
-                    <span>대응역량을 높이는 3대 핵심 성공 요인은 <strong>공정 개선 역량(PIC)</strong>, <strong>최고경영진 역량(TMC)</strong>, <strong>수출부서 교육 기반 역량(EDOCE)</strong>으로 통계적 유의성이 검증되었습니다.</span>
-                  </div>
-                  <div style="display: flex; gap: var(--space-2); align-items: flex-start; font-size: 11px; line-height: 1.5; color: var(--text-secondary); border-top: 1px solid rgba(226, 232, 240, 0.5); padding-top: 6px;">
-                    <span style="color: var(--clv-navy); font-weight: bold;">✔</span>
-                    <span>반면, <strong>단순한 수출 인원 확대는 대응력 상승에 아무런 효과가 없음</strong>이 밝혀져, 컴플라이언스 관리 인프라 및 체계적 정보 대응력의 확보가 중소기업 장벽 타개의 핵심 열쇠임을 방증합니다.</span>
-                  </div>
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- 핵심 인사이트 인용구 -->
-          <blockquote
-            class="problem-quote animate-on-scroll"
+          <!-- 학술 실증 연구: 무역장벽 대응역량(TBRC) 리서치 브리프 (그리드 바깥 와이드 100% 재배치로 완벽한 좌우 대칭 완성) -->
+          <div
+            class="research-brief-card animate-on-scroll"
             style="
-              font-size: var(--text-xl);
-              line-height: var(--leading-relaxed);
-              font-weight: 500;
-              text-align: center;
-              max-width: 650px;
-              margin: var(--space-12) auto 0;
-              padding: var(--space-4) 0;
-              border-top: 1px solid var(--surface-glass-border);
-              border-bottom: 1px solid var(--surface-glass-border);
-              color: var(--text-primary);
+              width: 100%;
+              background: var(--surface-glass);
+              backdrop-filter: blur(16px);
+              -webkit-backdrop-filter: blur(16px);
+              border: 1px solid var(--surface-glass-border);
+              border-radius: var(--radius-lg);
+              padding: var(--space-8);
+              box-shadow: var(--shadow-sm);
+              text-align: left;
+              margin-top: var(--space-8);
+              box-sizing: border-box;
             "
           >
-            "문제는 정보가 없는 게 아니라,
-            <strong>해석할 수 없다는 것.</strong>"
-          </blockquote>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                margin-bottom: var(--space-4);
+              "
+            >
+              <span style="font-size: var(--text-xl); line-height: 1">💡</span>
+              <h4
+                style="
+                  font-size: 15px;
+                  font-weight: 700;
+                  color: var(--clv-navy);
+                  margin: 0;
+                  text-transform: uppercase;
+                  letter-spacing: 0.03em;
+                "
+              >
+                학술 실증 분석: 중소기업의 무역장벽 대응역량(TBRC) 격차
+              </h4>
+            </div>
+            <p
+              style="
+                font-size: 13px;
+                line-height: 1.6;
+                color: var(--text-primary);
+                margin-bottom: var(--space-4);
+                font-weight: 600;
+              "
+            >
+              한국 교역상대국 57개국 데이터 및 국내 수출 중소기업 209개사 설문
+              실증 연구에 따르면,
+              <strong
+                >전담 수출부서가 구축된 기업이 없는 기업보다 무역장벽
+                대응역량(TBRC)이 통계적으로 유의하게 높은 수준</strong
+              >으로 드러났습니다.
+            </p>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+                gap: var(--space-4);
+                background: rgba(255, 255, 255, 0.5);
+                padding: var(--space-4);
+                border-radius: var(--radius-md);
+                border: 1px solid rgba(226, 232, 240, 0.8);
+              "
+            >
+              <div
+                style="
+                  display: flex;
+                  gap: var(--space-2);
+                  align-items: flex-start;
+                  font-size: 11px;
+                  line-height: 1.5;
+                  color: hsl(215, 25%, 27%);
+                  font-weight: 500;
+                "
+              >
+                <span style="color: var(--clv-green); font-weight: bold"
+                  >✔</span
+                >
+                <span
+                  >대응역량을 높이는 3대 핵심 성공 요인은
+                  <strong>공정 개선 역량(PIC)</strong>,
+                  <strong>최고경영진 역량(TMC)</strong>,
+                  <strong>수출부서 교육 기반 역량(EDOCE)</strong>으로 통계적
+                  유의성이 검증되었습니다.</span
+                >
+              </div>
+              <div
+                style="
+                  display: flex;
+                  gap: var(--space-2);
+                  align-items: flex-start;
+                  font-size: 11px;
+                  line-height: 1.5;
+                  color: hsl(215, 25%, 27%);
+                  font-weight: 500;
+                  border-top: none;
+                  border-left: 1px solid rgba(226, 232, 240, 0.5);
+                  padding-left: var(--space-4);
+                  padding-top: 0;
+                "
+              >
+                <span style="color: var(--clv-navy); font-weight: bold">✔</span>
+                <span
+                  >반면,
+                  <strong
+                    >단순한 수출 인원 확대는 대응력 상승에 아무런 효과가
+                    없음</strong
+                  >이 밝혀져, 컴플라이언스 관리 인프라 및 체계적 정보 대응력의
+                  확보가 중소기업 장벽 타개의 핵심 열쇠임을 방증합니다.</span
+                >
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -1107,9 +1380,74 @@
               role="tabpanel"
               aria-labelledby="tab-alerts"
             >
-              <div class="regulation-alerts">
-                <!-- 알림 카드 1 -->
-                <article class="alert-card" id="alert-fda">
+              <!-- 국가별 실시간 필터 버튼 (CEO 피드백 신설) -->
+              <div
+                class="alert-filters animate-on-scroll"
+                style="
+                  display: flex;
+                  justify-content: center;
+                  gap: var(--space-2);
+                  margin-bottom: var(--space-6);
+                  flex-wrap: wrap;
+                "
+              >
+                <button
+                  class="features__tab active alert-filter-btn"
+                  data-country="all"
+                  style="
+                    font-size: 11px;
+                    padding: var(--space-2) var(--space-4);
+                  "
+                >
+                  전체 세관
+                </button>
+                <button
+                  class="features__tab alert-filter-btn"
+                  data-country="us"
+                  style="
+                    font-size: 11px;
+                    padding: var(--space-2) var(--space-4);
+                  "
+                >
+                  🇺🇸 미국
+                </button>
+                <button
+                  class="features__tab alert-filter-btn"
+                  data-country="vn"
+                  style="
+                    font-size: 11px;
+                    padding: var(--space-2) var(--space-4);
+                  "
+                >
+                  🇻🇳 베트남
+                </button>
+                <button
+                  class="features__tab alert-filter-btn"
+                  data-country="cn"
+                  style="
+                    font-size: 11px;
+                    padding: var(--space-2) var(--space-4);
+                  "
+                >
+                  🇨🇳 중국
+                </button>
+              </div>
+
+              <div
+                class="regulation-alerts"
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  gap: var(--space-4);
+                "
+              >
+                <!-- 알림 카드 1 (미국) -->
+                <article
+                  class="alert-card"
+                  id="alert-fda"
+                  data-country="us"
+                  style="display: flex; transition: all 0.3s ease"
+                >
                   <span class="alert-card__badge alert-card__badge--red"
                     >긴급</span
                   >
@@ -1128,8 +1466,13 @@
                   </div>
                 </article>
 
-                <!-- 알림 카드 2 -->
-                <article class="alert-card" id="alert-textile">
+                <!-- 알림 카드 2 (베트남) -->
+                <article
+                  class="alert-card"
+                  id="alert-textile"
+                  data-country="vn"
+                  style="display: flex; transition: all 0.3s ease"
+                >
                   <span class="alert-card__badge alert-card__badge--amber"
                     >주의</span
                   >
@@ -1148,8 +1491,13 @@
                   </div>
                 </article>
 
-                <!-- 알림 카드 3 -->
-                <article class="alert-card" id="alert-cosmetics">
+                <!-- 알림 카드 3 (중국) -->
+                <article
+                  class="alert-card"
+                  id="alert-cosmetics"
+                  data-country="cn"
+                  style="display: flex; transition: all 0.3s ease"
+                >
                   <span class="alert-card__badge alert-card__badge--green"
                     >참고</span
                   >
@@ -1374,7 +1722,7 @@
               </p>
             </article>
 
-            <!-- 카드 3 -->
+            <!-- 카드 3: FTA 원산지 결정 기준 (치안 리스크 대체) -->
             <article class="source-card animate-on-scroll" id="source-risk">
               <div class="source-card__icon" style="color: var(--clv-green)">
                 <svg
@@ -1387,24 +1735,20 @@
                   stroke-width="1.8"
                   stroke-linecap="round"
                   stroke-linejoin="round"
-                  class="feather feather-alert-triangle"
+                  class="feather feather-shield"
                 >
-                  <path
-                    d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"
-                  ></path>
-                  <line x1="12" y1="9" x2="12" y2="13"></line>
-                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
                 </svg>
               </div>
-              <h3 class="source-card__title">외교부 치안 리스크</h3>
+              <h3 class="source-card__title">FTA 원산지 기준</h3>
               <p class="source-card__desc">
-                외교통상부 해외안전정보 실시간 알림 경보 API<br /><span
+                관세청 & WCO FTA 원산지 결정 기준(Rules of Origin) DB 연동<br /><span
                   style="
                     font-size: 11px;
                     opacity: 0.8;
                     color: var(--text-tertiary);
                   "
-                  >수출 목적지 및 경유지 리스크 상황 자동 판정</span
+                  >한-미, 한-아세안 등 협정별 PSR(품목별 기준) 자동 판정</span
                 >
               </p>
             </article>
@@ -1458,18 +1802,38 @@
           </h2>
 
           <div class="comparison__grid">
-            <!-- Clover 없이: 15일 실패 시나리오 -->
+            <!-- Clover 없이: 실패 리스크에 노출된 기존 상태 -->
             <div
               class="comparison__column comparison__column--before animate-on-scroll"
               id="comparison-before"
+              style="
+                padding: var(--space-6);
+                background: var(--surface-glass);
+                border: 1px solid var(--surface-glass-border);
+                border-radius: var(--radius-xl);
+                box-shadow: var(--shadow-sm);
+                text-align: center;
+              "
             >
-              <span class="comparison__label">BEFORE</span>
+              <span
+                class="comparison__label"
+                style="
+                  background: var(--alert-red-bg);
+                  color: var(--alert-red-text);
+                  padding: var(--space-1) var(--space-3);
+                  border-radius: var(--radius-full);
+                  font-size: var(--text-xs);
+                  font-weight: 700;
+                "
+                >BEFORE</span
+              >
               <div
                 class="comparison__image-container"
                 style="
                   border-radius: var(--radius-lg);
                   overflow: hidden;
-                  margin-bottom: var(--space-4);
+                  margin-top: var(--space-4);
+                  margin-bottom: var(--space-6);
                   border: 1px solid var(--surface-glass-border);
                   height: 160px;
                 "
@@ -1480,91 +1844,232 @@
                   style="width: 100%; height: 100%; object-fit: cover"
                 />
               </div>
-              <h3 class="comparison__title">기존 무역 업무 프로세스</h3>
-              <ol class="comparison__list">
-                <li class="comparison__item">
-                  <strong
-                    style="
-                      display: block;
-                      font-family: var(--font-heading);
-                      color: var(--text-primary);
-                      font-size: 12px;
-                      text-transform: uppercase;
-                    "
-                    >Day 1</strong
-                  >
-                  수출 제품 규제 정보를 포탈에 검색 및 조각 정보 수집
-                </li>
-                <li class="comparison__item">
-                  <strong
-                    style="
-                      display: block;
-                      font-family: var(--font-heading);
-                      color: var(--text-primary);
-                      font-size: 12px;
-                      text-transform: uppercase;
-                    "
-                    >Day 3</strong
-                  >
-                  개인 블로그/지식인 등 비공식 정보에 근거한 부정확한 예측
-                </li>
-                <li class="comparison__item">
-                  <strong
-                    style="
-                      display: block;
-                      font-family: var(--font-heading);
-                      color: var(--text-primary);
-                      font-size: 12px;
-                      text-transform: uppercase;
-                    "
-                    >Day 5</strong
-                  >
-                  전문가 상담 수배 및 관세사 답변 대기로 일정 지연
-                </li>
-                <li class="comparison__item">
-                  <strong
-                    style="
-                      display: block;
-                      font-family: var(--font-heading);
-                      color: var(--text-primary);
-                      font-size: 12px;
-                      text-transform: uppercase;
-                    "
-                    >Day 8</strong
-                  >
-                  오분류된 지식에 근거해 미비한 서류 구비 후 임의 선적
-                </li>
-                <li
-                  class="comparison__item"
-                  style="color: var(--alert-red-text); font-weight: 500"
+              <h3
+                class="comparison__title"
+                style="
+                  font-size: var(--text-lg);
+                  font-weight: 700;
+                  margin-bottom: var(--space-6);
+                  color: var(--text-primary);
+                "
+              >
+                기존 수작업 무역 업무
+              </h3>
+              <div
+                class="comparison__metrics"
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  gap: var(--space-4);
+                "
+              >
+                <div
+                  style="
+                    background: rgba(254, 242, 242, 0.6);
+                    padding: var(--space-4);
+                    border-radius: var(--radius-md);
+                    border-left: 4px solid var(--alert-red-border);
+                    text-align: left;
+                  "
                 >
-                  <strong
+                  <div
                     style="
-                      display: block;
-                      font-family: var(--font-heading);
+                      font-size: 11px;
+                      font-weight: 700;
                       color: var(--alert-red-text);
-                      font-size: 12px;
+                      margin-bottom: 2px;
                       text-transform: uppercase;
+                      letter-spacing: 0.05em;
                     "
-                    >Day 15</strong
                   >
-                  ❌ 현지 도착 시 통관 거부 및 보관료/반송 추가비용 발생
-                </li>
-              </ol>
+                    평균 규제 조사 시간
+                  </div>
+                  <div
+                    style="
+                      font-size: var(--text-md);
+                      font-weight: 800;
+                      color: var(--text-primary);
+                      margin-bottom: 2px;
+                    "
+                  >
+                    15시간 이상 소요 (조각 정보 탐색)
+                  </div>
+                  <div
+                    style="
+                      font-size: 11px;
+                      color: var(--text-secondary);
+                      line-height: 1.4;
+                      margin: 0;
+                    "
+                  >
+                    포털 검색, 해외 정부 기관 고시문 해석 등 수동 탐색으로 시간
+                    유실.
+                  </div>
+                </div>
+                <div
+                  style="
+                    background: rgba(254, 242, 242, 0.6);
+                    padding: var(--space-4);
+                    border-radius: var(--radius-md);
+                    border-left: 4px solid var(--alert-red-border);
+                    text-align: left;
+                  "
+                >
+                  <div
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: var(--alert-red-text);
+                      margin-bottom: 2px;
+                      text-transform: uppercase;
+                      letter-spacing: 0.05em;
+                    "
+                  >
+                    컴플라이언스 오류율
+                  </div>
+                  <div
+                    style="
+                      font-size: var(--text-md);
+                      font-weight: 800;
+                      color: var(--text-primary);
+                      margin-bottom: 2px;
+                    "
+                  >
+                    평균 38% 돌발 발생
+                  </div>
+                  <div
+                    style="
+                      font-size: 11px;
+                      color: var(--text-secondary);
+                      line-height: 1.4;
+                      margin: 0;
+                    "
+                  >
+                    전담 부재 시 HS코드 오분류 및 원본/사본 서류 오입력 상시
+                    노출.
+                  </div>
+                </div>
+                <div
+                  style="
+                    background: rgba(254, 242, 242, 0.6);
+                    padding: var(--space-4);
+                    border-radius: var(--radius-md);
+                    border-left: 4px solid var(--alert-red-border);
+                    text-align: left;
+                  "
+                >
+                  <div
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: var(--alert-red-text);
+                      margin-bottom: 2px;
+                      text-transform: uppercase;
+                      letter-spacing: 0.05em;
+                    "
+                  >
+                    통관 반려 리스크
+                  </div>
+                  <div
+                    style="
+                      font-size: var(--text-md);
+                      font-weight: 800;
+                      color: var(--text-primary);
+                      margin-bottom: 2px;
+                    "
+                  >
+                    NPP(반려) 비용 폭탄 노출
+                  </div>
+                  <div
+                    style="
+                      font-size: 11px;
+                      color: var(--text-secondary);
+                      line-height: 1.4;
+                      margin: 0;
+                    "
+                  >
+                    서류 불일치 발생 시 고액 보관료, 지체료 및 세관 행정벌금
+                    누적.
+                  </div>
+                </div>
+                <div
+                  style="
+                    background: rgba(254, 242, 242, 0.6);
+                    padding: var(--space-4);
+                    border-radius: var(--radius-md);
+                    border-left: 4px solid var(--alert-red-border);
+                    text-align: left;
+                  "
+                >
+                  <div
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: var(--alert-red-text);
+                      margin-bottom: 2px;
+                      text-transform: uppercase;
+                      letter-spacing: 0.05em;
+                    "
+                  >
+                    전체 프로세스 소요
+                  </div>
+                  <div
+                    style="
+                      font-size: var(--text-md);
+                      font-weight: 800;
+                      color: var(--text-primary);
+                      margin-bottom: 2px;
+                    "
+                  >
+                    평균 5일 ~ 7일 이상 지연
+                  </div>
+                  <div
+                    style="
+                      font-size: 11px;
+                      color: var(--text-secondary);
+                      line-height: 1.4;
+                      margin: 0;
+                    "
+                  >
+                    관세사 전화 대기 및 선적 지연으로 바이어 신뢰 및 적기 시장
+                    진입 상실.
+                  </div>
+                </div>
+              </div>
             </div>
 
-            <!-- Clover 사용: 1일 성공 시나리오 -->
+            <!-- Clover 사용: 극도의 효율을 달성한 인텔리전스 상태 -->
             <div
               class="comparison__column comparison__column--after animate-on-scroll"
               id="comparison-after"
+              style="
+                padding: var(--space-6);
+                background: var(--surface-glass);
+                border: 1px solid var(--surface-glass-border);
+                border-radius: var(--radius-xl);
+                box-shadow: var(--shadow-sm);
+                text-align: center;
+              "
             >
-              <span class="comparison__label">AFTER</span>
+              <span
+                class="comparison__label"
+                style="
+                  background: var(--alert-green-bg);
+                  color: var(--alert-green-text);
+                  padding: var(--space-1) var(--space-3);
+                  border-radius: var(--radius-full);
+                  font-size: var(--text-xs);
+                  font-weight: 700;
+                "
+                >AFTER</span
+              >
               <div
                 class="comparison__image-container"
                 style="
                   border-radius: var(--radius-lg);
                   overflow: hidden;
-                  margin-bottom: var(--space-4);
+                  margin-top: var(--space-4);
+                  margin-bottom: var(--space-6);
                   border: 1px solid var(--surface-glass-border);
                   height: 160px;
                 "
@@ -1575,62 +2080,198 @@
                   style="width: 100%; height: 100%; object-fit: cover"
                 />
               </div>
-              <h3 class="comparison__title">Clover AI 기반 업무 프로세스</h3>
-              <ol class="comparison__list">
-                <li class="comparison__item">
-                  <strong
+              <h3
+                class="comparison__title"
+                style="
+                  font-size: var(--text-lg);
+                  font-weight: 700;
+                  margin-bottom: var(--space-6);
+                  color: var(--text-primary);
+                "
+              >
+                Clover AI 도입 후
+              </h3>
+              <div
+                class="comparison__metrics"
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  gap: var(--space-4);
+                "
+              >
+                <div
+                  style="
+                    background: rgba(236, 253, 245, 0.6);
+                    padding: var(--space-4);
+                    border-radius: var(--radius-md);
+                    border-left: 4px solid var(--alert-green-border);
+                    text-align: left;
+                  "
+                >
+                  <div
                     style="
-                      display: block;
-                      font-family: var(--font-heading);
-                      color: var(--clv-green);
-                      font-size: 12px;
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: var(--alert-green-text);
+                      margin-bottom: 2px;
                       text-transform: uppercase;
+                      letter-spacing: 0.05em;
                     "
-                    >10분</strong
                   >
-                  Clover 품목 및 수입국 스캔을 통해 실시간 통관 리스크 판독 완료
-                </li>
-                <li class="comparison__item">
-                  <strong
+                    평균 규제 조사 시간
+                  </div>
+                  <div
                     style="
-                      display: block;
-                      font-family: var(--font-heading);
+                      font-size: var(--text-md);
+                      font-weight: 800;
                       color: var(--clv-green);
-                      font-size: 12px;
-                      text-transform: uppercase;
+                      margin-bottom: 2px;
                     "
-                    >20분</strong
                   >
-                  AI가 스캔 결과에 부합하는 서류 체크리스트 자동 작성 및
-                  다운로드
-                </li>
-                <li class="comparison__item">
-                  <strong
+                    즉시 (10초 이내 AI 매핑)
+                  </div>
+                  <div
                     style="
-                      display: block;
-                      font-family: var(--font-heading);
-                      color: var(--clv-green);
-                      font-size: 12px;
-                      text-transform: uppercase;
+                      font-size: 11px;
+                      color: var(--text-secondary);
+                      line-height: 1.4;
+                      margin: 0;
                     "
-                    >1시간</strong
                   >
-                  필요 요건을 완벽하게 갖춘 뒤 세관 제출 서류 검수 완료
-                </li>
-                <li class="comparison__item">
-                  <strong
+                    품목명과 목적지만 입력하면 세관 서류 및 관세율 최적 데이터를
+                    원클릭 추출.
+                  </div>
+                </div>
+                <div
+                  style="
+                    background: rgba(236, 253, 245, 0.6);
+                    padding: var(--space-4);
+                    border-radius: var(--radius-md);
+                    border-left: 4px solid var(--alert-green-border);
+                    text-align: left;
+                  "
+                >
+                  <div
                     style="
-                      display: block;
-                      font-family: var(--font-heading);
-                      color: var(--clv-green);
-                      font-size: 12px;
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: var(--alert-green-text);
+                      margin-bottom: 2px;
                       text-transform: uppercase;
+                      letter-spacing: 0.05em;
                     "
-                    >Day 1</strong
                   >
-                  ✅ 안전 선적 및 100% 무사고 즉시 세관 통관 성공
-                </li>
-              </ol>
+                    컴플라이언스 오류율
+                  </div>
+                  <div
+                    style="
+                      font-size: var(--text-md);
+                      font-weight: 800;
+                      color: var(--clv-green);
+                      margin-bottom: 2px;
+                    "
+                  >
+                    0.1% 미만 최소화
+                  </div>
+                  <div
+                    style="
+                      font-size: 11px;
+                      color: var(--text-secondary);
+                      line-height: 1.4;
+                      margin: 0;
+                    "
+                  >
+                    WCO 및 관세청 공식 판례 데이터 학습 알고리즘 기반 기하학적
+                    매치율 제공.
+                  </div>
+                </div>
+                <div
+                  style="
+                    background: rgba(236, 253, 245, 0.6);
+                    padding: var(--space-4);
+                    border-radius: var(--radius-md);
+                    border-left: 4px solid var(--alert-green-border);
+                    text-align: left;
+                  "
+                >
+                  <div
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: var(--alert-green-text);
+                      margin-bottom: 2px;
+                      text-transform: uppercase;
+                      letter-spacing: 0.05em;
+                    "
+                  >
+                    통관 반려 리스크
+                  </div>
+                  <div
+                    style="
+                      font-size: var(--text-md);
+                      font-weight: 800;
+                      color: var(--clv-green);
+                      margin-bottom: 2px;
+                    "
+                  >
+                    사전 100% 원천 예방
+                  </div>
+                  <div
+                    style="
+                      font-size: 11px;
+                      color: var(--text-secondary);
+                      line-height: 1.4;
+                      margin: 0;
+                    "
+                  >
+                    선적 전 필수 체크리스트와 서류 구비 요건을 완벽 매칭하여
+                    리스크 전면 상쇄.
+                  </div>
+                </div>
+                <div
+                  style="
+                    background: rgba(236, 253, 245, 0.6);
+                    padding: var(--space-4);
+                    border-radius: var(--radius-md);
+                    border-left: 4px solid var(--alert-green-border);
+                    text-align: left;
+                  "
+                >
+                  <div
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: var(--alert-green-text);
+                      margin-bottom: 2px;
+                      text-transform: uppercase;
+                      letter-spacing: 0.05em;
+                    "
+                  >
+                    전체 프로세스 소요
+                  </div>
+                  <div
+                    style="
+                      font-size: var(--text-md);
+                      font-weight: 800;
+                      color: var(--clv-green);
+                      margin-bottom: 2px;
+                    "
+                  >
+                    즉시 서류 자동 구비 (10분 완료)
+                  </div>
+                  <div
+                    style="
+                      font-size: 11px;
+                      color: var(--text-secondary);
+                      line-height: 1.4;
+                      margin: 0;
+                    "
+                  >
+                    조사부터 체크리스트 확인까지 일사천리로 선적 서류 구비가
+                    완성되어 당일 선적.
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1650,18 +2291,7 @@
             </p>
             <div class="cta__actions animate-on-scroll">
               <a
-                href="#"
-                class="btn btn-cta-primary"
-                id="cta-start"
-                style="
-                  padding: var(--space-4) var(--space-10);
-                  font-weight: 700;
-                  border-radius: var(--radius-full);
-                "
-                >무료로 시작하기</a
-              >
-              <a
-                href="#"
+                href="mailto:taylor.kim6873@gmail.com?subject=[Clover Trade] 데모 요청&body=안녕하세요,%20Clover%20Trade%20데모%20요청드립니다.%0A%0A-%20회사명:%0A-%20담당자%20성함/직책:%0A-%20연락처:%0A-%20문의사항%20(선택):"
                 class="btn btn-cta-secondary"
                 id="cta-demo"
                 style="
@@ -1737,8 +2367,8 @@
             <address style="font-style: normal">
               <ul class="footer__links" role="list">
                 <li>
-                  <a href="mailto:hello@clovertrade.kr" class="footer__link"
-                    >hello@clovertrade.kr</a
+                  <a href="mailto:taylor.kim6873@gmail.com" class="footer__link"
+                    >taylor.kim6873@gmail.com</a
                   >
                 </li>
                 <li><a href="#" class="footer__link">이용 약관</a></li>

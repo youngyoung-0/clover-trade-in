@@ -568,7 +568,49 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // ──────────────────────────────────────────────
+  // 9. 규제 알림 센터 실시간 국가 필터링 인터랙션 (CEO 피드백 신설)
+  // ──────────────────────────────────────────────
+  const alertFilterButtons = document.querySelectorAll('.alert-filter-btn');
+  const alertCards = document.querySelectorAll('.alert-card');
+
+  if (alertFilterButtons.length > 0 && alertCards.length > 0) {
+    alertFilterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const selectedCountry = btn.getAttribute('data-country');
+        if (!selectedCountry) return;
+
+        // 1. 모든 알림 필터 버튼에서 active 클래스 제거
+        alertFilterButtons.forEach((b) => {
+          b.classList.remove('active');
+        });
+        // 2. 클릭한 필터 버튼에 active 클래스 주입
+        btn.classList.add('active');
+
+        // 3. 카드 필터링 처리 (부드러운 페이드인/아웃 전환 지원)
+        alertCards.forEach((card) => {
+          const cardCountry = card.getAttribute('data-country');
+          if (selectedCountry === 'all' || cardCountry === selectedCountry) {
+            // 카드를 즉시 표시하고 부드러운 전환 대기
+            card.style.display = 'flex';
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(8px)';
+            requestAnimationFrame(() => {
+              card.style.opacity = '1';
+              card.style.transform = 'translateY(0)';
+            });
+          } else {
+            // 카드 서서히 사라짐 처리 후 안 보이게 숨김
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(8px)';
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  }
+
+  // ──────────────────────────────────────────────
   // 초기화 완료 로그
   // ──────────────────────────────────────────────
-  console.log('[Clover Trade] BEM 인터랙션 시스템 로드 완료');
+  console.log('[Clover Trade] BEM 인터랙션 시스템 및 CEO 피드백 최적화 로드 완료');
 });

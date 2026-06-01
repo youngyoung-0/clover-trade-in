@@ -130,26 +130,35 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /**
-   * 숫자를 천 단위 콤마로 포맷
+   * 숫자를 천 단위 콤마 및 소수점 자리 포맷 (toLocaleString 적용)
    * @param {number} num
+   * @param {number} decimals
    * @returns {string}
    */
-  function formatNumberWithCommas(num) {
-    return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  function formatNumberWithCommas(num, decimals = 0) {
+    return num.toLocaleString('ko-KR', {
+      minimumFractionDigits: decimals,
+      maximumFractionDigits: decimals
+    });
   }
 
   /**
-   * 카운터 애니메이션 실행
+   * 카운터 애니메이션 실행 (실수형 소수점 동적 지원)
    * @param {HTMLElement} el - .stat-number 요소
    */
   function animateCounter(el) {
-    const target = parseInt(el.getAttribute('data-target'), 10);
+    const targetAttr = el.getAttribute('data-target');
+    const target = parseFloat(targetAttr);
     const suffix = el.getAttribute('data-suffix') || '';
     const duration = 2000; // 2초
 
+    // 소수점 여부 및 자릿수 자동 감지
+    const isDecimal = targetAttr.includes('.');
+    const decimals = isDecimal ? (targetAttr.split('.')[1] || '').length : 0;
+
     // 모션 감소 설정 시 즉시 표시
     if (prefersReducedMotion) {
-      el.textContent = formatNumberWithCommas(target) + suffix;
+      el.textContent = formatNumberWithCommas(target, decimals) + suffix;
       return;
     }
 
@@ -159,9 +168,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const elapsed = currentTime - startTime;
       const progress = Math.min(elapsed / duration, 1);
       const easedProgress = easeOutQuart(progress);
-      const currentValue = Math.round(easedProgress * target);
+      const currentValue = easedProgress * target;
 
-      el.textContent = formatNumberWithCommas(currentValue) + suffix;
+      el.textContent = formatNumberWithCommas(currentValue, decimals) + suffix;
 
       if (progress < 1) {
         requestAnimationFrame(updateCounter);

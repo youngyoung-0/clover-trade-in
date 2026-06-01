@@ -52,46 +52,9 @@ clover-trade-in/
 
 ---
 
-## 🛠️ 개발 DX & 로컬 실행 방법
-
-로컬 환경에서 웹사이트를 구동하여 인터랙션 효과(타이핑 스트리밍, 카운트업, 게이지 컴파일 등)를 완전하게 보려면 웹 서버를 통해 여는 것을 권장합니다.
-
-### 방법 A: Node.js (npx) 사용 (실시간 코드 변경 반영 - 추천)
-```bash
-npx -y live-server .
-```
-* 주소: 자동으로 `http://127.0.0.1:8080` 웹 브라우저 창이 열립니다.
-
-### 방법 B: Python 내장 웹 서버 사용
-```bash
-python3 -m http.server 8000
-```
-* 주소: 웹 브라우저 창에 `http://localhost:8000`을 입력하여 접속합니다.
-
----
-
-## 🚀 GitHub Pages를 통한 초고속 자동 배포
-
-본 저장소는 커밋을 반영해 GitHub에 푸시하는 즉시 별도 배포 툴 없이 **GitHub Pages** 상에 완전 자동 배포 및 동기화됩니다.
-
-1. 본인의 코드를 원격 저장소에 푸시합니다.
-   ```bash
-   git add .
-   git commit -m "feat: Clover Trade 소개 페이지 배포"
-   git push origin main
-   ```
-2. GitHub 저장소의 **Settings** -> **Pages** 탭으로 이동합니다.
-3. **Build and deployment** 섹션의 **Source**를 `GitHub Actions`로 설정해 줍니다.
-4. 상단 **Actions** 탭에서 배포가 완료된 것을 확인한 뒤 나만의 무료 배포 URL을 즉시 사용할 수 있습니다.
-
----
-
 ## 🛡️ 신뢰도 공공 데이터 출처
 
 - **규제**: WTO ePing SPS/TBT 데이터베이스
 - **관세**: 관세청 수출입무역통계 및 ITC Market Access Map
 - **리스크**: 외교통상부 국가/지역별 치안 안전 정보 API
 - **HS 코드**: 관세평가분류원 품목분류 결정 사례 DB 및 WCO 해설서
-
----
-*Last Updated: 2026년 5월 - Clover Trade-in Dev Team*

@@ -1808,3 +1808,47 @@ select,
     padding-top: var(--space-3) !important;
   }
 }
+
+/* ────────────────────────────────────────────────────────────
+   11. Hero Mockup Mobile Responsiveness
+   ──────────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .hero__mockup-wrapper {
+    margin-top: var(--space-8) !important;
+    padding: 0 var(--space-2) !important;
+  }
+  
+  .hero-mockup-window {
+    padding-bottom: var(--space-4) !important;
+    border-radius: var(--radius-lg) !important;
+  }
+  
+  .mockup-header {
+    padding: 0 var(--space-3) !important;
+  }
+  
+  .mockup-url-bar {
+    width: 65% !important;
+    font-size: 10px !important;
+  }
+  
+  .mockup-body {
+    grid-template-columns: 1fr !important;
+    gap: var(--space-6) !important;
+    padding: var(--space-4) !important;
+  }
+  
+  .mockup-body__history {
+    border-right: none !important;
+    border-bottom: 1px solid var(--surface-glass-border) !important;
+    padding-right: 0 !important;
+    padding-bottom: var(--space-4) !important;
+  }
+  
+  /* 모바일에서 2열(분석 영역)의 테두리가 없어져 3열과의 경계를 더 명확히 해 주기 위해 구분선 추가 */
+  .mockup-body__analysis {
+    border-bottom: 1px solid var(--surface-glass-border) !important;
+    padding-bottom: var(--space-4) !important;
+  }
+}
+
